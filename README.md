@@ -6,12 +6,18 @@ It collects nothing and sends nothing.
 
 ## Install
 
-1. Download this project and unzip it if needed.
-2. Open `chrome://extensions` and turn on **Developer mode** (top right).
-3. Click **Load unpacked** and pick the `extension` folder.
-4. Pin Lay Off! from the puzzle-piece menu.
+It is not in the Chrome Web Store, so you load it from a folder. You need Chrome 110 or newer, or another Chromium browser such as Edge or Brave.
 
-Keep the folder where it is, because Chrome loads the extension from there. It also works in other Chromium browsers such as Edge and Brave.
+1. On [the GitHub page](https://github.com/richardcevans/lay-off), click the green **Code** button, then **Download ZIP**.
+2. Unzip it and move the unzipped folder somewhere permanent. The browser runs the extension from there, so it stops working if you move or delete the folder.
+3. Open `chrome://extensions` (`edge://extensions` in Edge, `brave://extensions` in Brave).
+4. Turn on **Developer mode**.
+5. Click **Load unpacked** and pick the folder named `extension` inside the folder you unzipped. It is the one that contains `manifest.json`.
+6. In Chrome, click the puzzle-piece icon in the toolbar and pin **Lay Off!** so its button is always visible.
+
+**To update:** download the ZIP again, replace the old files, then click the reload arrow on the Lay Off! card at `chrome://extensions`.
+
+**To remove:** click **Remove** on that card, then delete the folder.
 
 ## Use
 
