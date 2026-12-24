@@ -12,7 +12,18 @@ It is not in the Chrome Web Store, so you load it from a folder. You need Chrome
 2. Unzip it and move the unzipped folder somewhere permanent. The browser runs the extension from there, so it stops working if you move or delete the folder.
 3. Open `chrome://extensions` (`edge://extensions` in Edge, `brave://extensions` in Brave).
 4. Turn on **Developer mode**.
-5. Click **Load unpacked** and pick the folder named `extension` inside the folder you unzipped. It is the one that contains `manifest.json`.
+5. Click **Load unpacked**, open the unzipped folder, and select the **`extension`** folder inside it. Do not select the project folder itself.
+
+   ```
+   lay-off-main/
+   ├── extension/     <-- select this one
+   ├── tests/
+   ├── LICENSE.md
+   └── README.md
+   ```
+
+   > **"Manifest file is missing or unreadable"?** That means the outer folder was selected. Click **Load unpacked** again and select `extension`.
+
 6. In Chrome, click the puzzle-piece icon in the toolbar and pin **Lay Off!** so its button is always visible.
 
 **To update:** download the ZIP again, replace the old files, then click the reload arrow on the Lay Off! card at `chrome://extensions`.
